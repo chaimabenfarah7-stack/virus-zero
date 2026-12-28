@@ -1,0 +1,53 @@
+{
+  "nom": "Sans confinement",
+  "machines": [
+    "PC1",
+    "PC2",
+    "PC3",
+    "PC4",
+    "PC5",
+    "SERVEUR",
+    "PC6",
+    "PC7"
+  ],
+  "liens": [
+    [
+      "PC1",
+      "PC2"
+    ],
+    [
+      "PC1",
+      "PC3"
+    ],
+    [
+      "PC2",
+      "PC4"
+    ],
+    [
+      "PC3",
+      "PC4"
+    ],
+    [
+      "PC4",
+      "PC5"
+    ],
+    [
+      "PC5",
+      "SERVEUR"
+    ],
+    [
+      "PC5",
+      "PC6"
+    ],
+    [
+      "PC6",
+      "PC7"
+    ]
+  ],
+  "poste_initial": "PC1",
+  "poste_service": "SERVEUR",
+  "graine": 42,
+  "probabilite": 0.7,
+  "duree": 10,
+  "decisions": []
+}

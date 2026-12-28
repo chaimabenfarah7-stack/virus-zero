@@ -1,0 +1,30 @@
+{
+  "nom": "Cas de test A-B-C",
+  "machines": [
+    "A",
+    "B",
+    "C"
+  ],
+  "liens": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ]
+  ],
+  "poste_initial": "A",
+  "poste_service": "B",
+  "graine": 42,
+  "probabilite": 1.0,
+  "duree": 5,
+  "decisions": [
+    {
+      "instant": 0,
+      "action": "isoler",
+      "machine": "A"
+    }
+  ]
+}
